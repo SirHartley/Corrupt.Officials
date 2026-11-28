@@ -2,7 +2,7 @@
     "id": "corruptofficials",
     "name": "Corrupt.Officials",
     "author": "SirHartley",
-    "version": "1.0.b",
+    "version": "1.0.c",
     "description": "A challenge mod modifying colony income to provide diminishing returns after a cutoff for more sustainable income growth.",
     "gameVersion": "0.98.5a-RC6",
     "jars":["jars/src.jar"],
